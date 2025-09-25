@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Météo en Direct</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌤️ Météo en Direct</h1>
+    <p>Entrez un pays et une ville pour connaître la météo actuelle</p>
+  </header>
+
+  <main>
+    <!-- Formulaire de recherche -->
+    <section class="search-box">
+        
+      
+        <input type="text" id="city" name="city" placeholder="Entrez la ville..." required>
+        <button type="submit" onclick="getWeatherbyCity()">Rechercher</button>
+     
+
+       <button id="geo-btn" onclick="geolocation()">🌍 Utiliser ma localisation</button>
+    </section>
+   
+    <section class="weather-display" id="weather-display">
+        <h4 id="temperature"></h4>
+      <!-- Ici on affichera la météo -->
+      <div class="placeholder">
+        <h4 id="temperature"></h4>
+        <h4 id="humidity"></h4>
+        <h4 id="wind"></h4>
+        <p id="description"></p>
+        <p>🔍 Recherchez une ville pour voir la météo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Créé avec ❤️ par Toi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
